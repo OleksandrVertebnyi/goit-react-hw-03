@@ -1,0 +1,20 @@
+.contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #888;
+  border-radius: 8px;
+}
+
+.button {
+  background-color: #e0e0e0;
+  border: 1px solid #999;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 4px 10px;
+}
+
+.button:hover {
+  background-color: #ccc;
+}
